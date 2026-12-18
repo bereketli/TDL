@@ -42,13 +42,11 @@ export default function Website({ site }: { site: PublishedSite }) {
   function openPhotos(title: string, photos: string[], index: number) {
     setModal({ kind: 'project', title, photos, index });
   }
-  // Match the server-rendered defaults first, then restore browser preferences.
+  // Match the server-rendered defaults first, then restore the saved language.
   useEffect(() => {
     try {
       const savedLanguage = localStorage.getItem('tdl-language');
-      const savedTheme = localStorage.getItem('tdl-theme');
       if (savedLanguage === 'en' || savedLanguage === 'am' || savedLanguage === 'om') setLanguage(savedLanguage);
-      if (savedTheme === 'light' || savedTheme === 'dark') setTheme(savedTheme);
     } catch { /* The controls still work when browser storage is unavailable. */ }
     setPreferencesReady(true);
   }, []);
@@ -56,7 +54,7 @@ export default function Website({ site }: { site: PublishedSite }) {
     if (!preferencesReady) return;
     document.documentElement.lang = language;
     document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem('tdl-language', language); localStorage.setItem('tdl-theme', theme); } catch { /* Memory-only preferences are sufficient. */ }
+    try { localStorage.setItem('tdl-language', language); } catch { /* Memory-only preferences are sufficient. */ }
   }, [language, theme, preferencesReady]);
   useScrollReveals();
   return <>
