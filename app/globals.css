@@ -837,10 +837,8 @@ body:has(.hero-copy) .site-header {
 }
 
 .photo-viewer {
-  --photo-width: min(1320px, 92vw, calc(88dvh * var(--photo-ratio)));
-  width: calc(var(--photo-width) + 14px);
+  width: min(1320px, 94vw, 125svh);
   padding: 6px;
-  transition: width .5s ease;
   overflow: hidden;
   max-width: none;
   max-height: calc(88dvh + 14px);
@@ -855,8 +853,7 @@ body:has(.hero-copy) .site-header {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  height: calc(var(--photo-width) / var(--photo-ratio));
-  transition: height .5s ease;
+  height: min(86svh, 120vw, 900px);
   border-radius: 9px;
   background: color-mix(in srgb, var(--bg) 65%, var(--panel));
 }

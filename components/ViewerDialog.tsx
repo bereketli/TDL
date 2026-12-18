@@ -1,6 +1,5 @@
 'use client';
-import dimensions from '@/data/image-dimensions.json';
-import { type CSSProperties, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, X } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { projectPhotoLabels, type Copy, type Language } from '@/lib/content';
@@ -64,7 +63,6 @@ export function ViewerDialog({ t, language, modal, projects, onSelectProject, on
     previous: labels.previous, next: labels.next,
   } : null;
 
-  const size = view && dimensions[view.src as keyof typeof dimensions];
 
   useEffect(() => () => window.clearTimeout(closeTimer.current), []);
 
@@ -90,7 +88,6 @@ export function ViewerDialog({ t, language, modal, projects, onSelectProject, on
     return () => { dialog.close(); document.body.style.overflow = previousOverflow; focused?.focus(); };
   }, [isOpen]);
   return <dialog ref={dialogRef} className={view ? 'photo-viewer' : undefined} data-closing={closing || undefined}
-    style={view ? { '--photo-ratio': size ? size.width / size.height : 16 / 10 } as CSSProperties : undefined}
     aria-labelledby="viewer-title"
     onCancel={event => { event.preventDefault(); closeViewer(); }}
     onClick={event => { if (event.target === dialogRef.current) closeViewer(); }}
