@@ -38,7 +38,6 @@ export const visibilityLabels = {
   gallery: 'Photo collection',
   materials: 'Materials',
   applications: 'Applications',
-  process: 'Process',
 } as const;
 
 export const projectFields = {

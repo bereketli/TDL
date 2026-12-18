@@ -17,7 +17,7 @@ try {
   }
   if (!response?.ok) throw new Error(`Production page did not start: ${logs}`);
   const html = await response.text();
-  if (!/<html\b[^>]*\bdata-theme="dark"/.test(html)) throw new Error('The initial server-rendered theme should be dark.');
+  if (!/<html\b[^>]*\bdata-theme="light"/.test(html)) throw new Error('The initial server-rendered theme should be light.');
   for (const content of ['Fuyat Hotel', 'Olkai Coffee Roasters', 'Hillside Real Estate', 'Debre Birhan MESOB Center', 'Physical sampling', 'Afaan Oromoo', 'tel:+251911475124', 'id="before-after"']) {
     if (!html.includes(content)) throw new Error(`Server-rendered page missing: ${content}`);
   }

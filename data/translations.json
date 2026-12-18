@@ -9,8 +9,8 @@
     "start": "Start a project",
     "eyebrow": "TDL ENGINEERING PLC · ADDIS ABABA",
     "title": [
-      "Engineering precision.",
-      "Architectural expression."
+      "Engineering the Face of tomorrow",
+      "One facade at a time"
     ],
     "intro": "The Design Lab designs, engineers and fabricates advanced 3D façade systems for commercial and residential buildings.",
     "introExtended": "We bring depth, texture and sculptural geometry to architectural envelopes, combining creative vision with the precision of engineering.",
@@ -70,22 +70,6 @@
     "materials": "SURFACE PROTECTION & FINISH",
     "materialTitle": "Protection with\narchitectural character.",
     "materialText": "TDL integrates high grade powder coating into façade production. Smooth, uniform textures and project specific colours support the architectural vision, while the coating helps resist corrosion, chipping and scratching. The catalogue describes a solvent free finishing process.",
-    "process": "THE PROCESS",
-    "processTitle": "From paper model to real metal.",
-    "steps": [
-      "Consult",
-      "Model & visualise",
-      "Sample & refine",
-      "Produce & finish",
-      "Install"
-    ],
-    "stepDesc": [
-      "Discuss the building, design intent and project requirements.",
-      "Develop the parametric geometry and review 3D visualisations and video.",
-      "Test folds, patterns and details with physical models and samples.",
-      "Fabricate the approved components and apply the selected surface finish.",
-      "Assemble the façade on site, bringing the approved design into the built environment."
-    ],
     "contact": "LET’S MAKE SOMETHING DISTINCTIVE",
     "contactTitle": "Let’s build the\nnext landmark.",
     "contactText": "From a hospitality frontage to a residential entrance or a large civic façade, tell us what you have in mind. Our team can discuss custom design, manufacturing and installation for your next architectural vision.",
@@ -101,8 +85,6 @@
     "location": "Addis Ababa, Ethiopia",
     "footer": "TDL Engineering PLC · The Design Lab",
     "theme": "Switch color theme",
-    "playBackgroundVideo": "Play background video",
-    "pauseBackgroundVideo": "Pause background video",
     "language": "Language",
     "menu": "Open menu",
     "catalogue": "Download company catalogue",
@@ -110,10 +92,15 @@
     "aboutTitle": "Beyond a flat surface.",
     "aboutText": "A 3D façade introduces depth, texture and geometry to a building’s exterior. At TDL, advanced modelling and parametric design meet practical experimentation to create customised building skins for commercial and domestic projects. The catalogue also describes 3D printing as a tool used in some cases.",
     "teamTitle": "The artistry of engineering.",
+    "studioTeamPhoto": "Team members inspecting folded metal façade panels",
+    "studioSamplePhoto": "Gold façade panel prototype",
+    "studioFabricationPhoto": "Metalworker fabricating a façade panel",
     "teamText": "Our specialist team combines metalworking and façade assembly experience with close attention to the details. From testing a paper pattern to fine tuning metal intersections on site, the human touch is part of every architectural statement.",
     "projectsTitle": "Built work. Real character.",
     "projectsText": "Four projects from our company catalogue, showing the development of TDL’s work from its first 3D façade in 2024 to an 18 metre tall civic project in 2026.",
     "projectDetails": "Project details",
+    "openProjectPhotos": "View project photos",
+    "chooseProject": "Choose a project",
     "clientLabel": "Client",
     "locationLabel": "Location",
     "areaLabel": "Façade area",
@@ -121,11 +108,13 @@
     "heightLabel": "Building height",
     "applicationsLabel": "APPLICATIONS",
     "applicationsTitle": "More than a building skin.",
-    "applicationsText": "The catalogue shows façade patterns applied to entrance gateways, ceilings and architectural metalwork. It also features metal and signage work, extending the same attention to detail into the way people arrive at and identify a place.",
+    "applicationsText": "Folded and perforated metal panels are shaped to suit the scale, light and character of each installation.",
     "applicationNames": [
-      "Sculptural entrance gateways",
-      "Ceiling applications",
-      "Metalwork & signage"
+      "Cladding",
+      "Ceiling",
+      "Sun breaker",
+      "Aesthetic",
+      "Canopy"
     ],
     "finishPoints": [
       "Uniform textures and custom colours",
@@ -194,8 +183,8 @@
     "start": "ፕሮጀክት ይጀምሩ",
     "eyebrow": "ቲዲኤል ኢንጂነሪንግ ኃ.የተ.የግ.ማ · አዲስ አበባ",
     "title": [
-      "የምህንድስና ትክክለኛነት።",
-      "የሥነ ሕንፃ ውበት።"
+      "የነገን ገጽታ በምህንድስና መቅረጽ",
+      "አንድ የሕንፃ ገጽታ በአንድ ጊዜ"
     ],
     "intro": "ዘ ዲዛይን ላብ ለንግድና ለመኖሪያ ሕንፃዎች ዘመናዊ 3D ውጫዊ ገጽታዎችን ይነድፋል፣ የምህንድስና ሥራ ያከናውናል፣ ያመርታል።",
     "introExtended": "የፈጠራ ራዕይን ከምህንድስና ትክክለኛነት ጋር በማዋሃድ ለሕንፃዎች ጥልቀት፣ የገጽታ ልዩነትና ቅርጽ እንሰጣለን።",
@@ -255,22 +244,6 @@
     "materials": "የገጽታ ጥበቃና አጨራረስ",
     "materialTitle": "ጥበቃን ከውበት\nጋር እናዋህዳለን።",
     "materialText": "ቲዲኤል በማምረት ሂደቱ ከፍተኛ ጥራት ያለውን የዱቄት ቀለም ሽፋን ይጠቀማል። ለስላሳ ገጽታና ለፕሮጀክቱ የተመረጡ ቀለሞች ውበት ይሰጣሉ፤ ሽፋኑም ዝገትን፣ መላጥንና መቧጨርን ለመቋቋም ይረዳል። ካታሎጉ ሂደቱ ከሶልቬንት ነፃ መሆኑን ይገልጻል።",
-    "process": "የሥራ ሂደታችን",
-    "processTitle": "ከወረቀት ሞዴል ወደ ብረት።",
-    "steps": [
-      "ምክክር",
-      "ሞዴልና ማሳያ",
-      "ናሙናና ማሻሻያ",
-      "ማምረትና አጨራረስ",
-      "ተከላ"
-    ],
-    "stepDesc": [
-      "ስለ ሕንፃው፣ ስለ ንድፉና ስለ ፕሮጀክቱ ፍላጎት እንወያያለን።",
-      "የቅርጽ ሞዴል አዘጋጅተን የ3D ምስሎችንና ቪዲዮን እንገመግማለን።",
-      "እጥፋቶችንና ዝርዝሮችን በአካላዊ ሞዴሎችና ናሙናዎች እንፈትሻለን።",
-      "የጸደቁትን ክፍሎች አምርተን የተመረጠውን ሽፋን እንቀባለን።",
-      "የጸደቀውን ንድፍ በሕንፃው ቦታ እንገጥማለን።"
-    ],
     "contact": "አንድ ልዩ ነገር እንፍጠር",
     "contactTitle": "ቀጣዩን ልዩ ሕንፃ\nአብረን እንገንባ።",
     "contactText": "የሆቴል ገጽታ፣ የመኖሪያ መግቢያ ወይም ትልቅ የሕዝብ ሕንፃ ፕሮጀክት አለዎት? ስለ ንድፍ፣ ማምረትና ተከላ አብረን እንወያይ።",
@@ -286,8 +259,6 @@
     "location": "አዲስ አበባ፣ ኢትዮጵያ",
     "footer": "ቲዲኤል ኢንጂነሪንግ · ዘ ዲዛይን ላብ",
     "theme": "የቀለም ገጽታ ቀይር",
-    "playBackgroundVideo": "የጀርባ ቪዲዮውን አጫውት",
-    "pauseBackgroundVideo": "የጀርባ ቪዲዮውን ለአፍታ አቁም",
     "language": "ቋንቋ",
     "menu": "ምናሌ ክፈት",
     "catalogue": "የድርጅቱን ካታሎግ ያውርዱ",
@@ -295,10 +266,15 @@
     "aboutTitle": "ከጠፍጣፋ ገጽታ ባሻገር።",
     "aboutText": "የ3D ገጽታ ለሕንፃ ውጫዊ አካል ጥልቀትና ቅርጽ ይጨምራል። ቲዲኤል ዘመናዊ ሞዴሊንግንና ፓራሜትሪክ ንድፍን ከተግባራዊ ሙከራ ጋር በማዋሃድ ለንግድና ለመኖሪያ ሕንፃዎች ብጁ ሽፋኖችን ይፈጥራል። ካታሎጉ በአንዳንድ ሁኔታዎች 3D ህትመትም እንደሚጠቀም ይጠቅሳል።",
     "teamTitle": "የምህንድስና ጥበብ።",
+    "studioTeamPhoto": "የቡድን አባላት የታጠፉ የብረት ፓነሎችን ሲመረምሩ",
+    "studioSamplePhoto": "ወርቃማ የሕንፃ ገጽታ ፓነል ናሙና",
+    "studioFabricationPhoto": "የብረት ባለሙያ የሕንፃ ገጽታ ፓነል ሲያመርት",
     "teamText": "ቡድናችን የብረት ሥራና የሕንፃ ገጽታ ተከላ ልምድን ከዝርዝር ትኩረት ጋር ያጣምራል። ከወረቀት ቅርጽ ሙከራ እስከ በቦታው የብረት መገጣጠሚያ ሥራ ድረስ የሰው ሙያ ወሳኝ ነው።",
     "projectsTitle": "የተገነቡ ሥራዎች። ልዩ ባህሪ።",
     "projectsText": "ከ2024 የመጀመሪያው 3D ገጽታ እስከ 2026 ባለ18 ሜትር ከፍታ የሕዝብ ሕንፃ ድረስ፣ ከድርጅታችን ካታሎግ የተመረጡ አራት ፕሮጀክቶች።",
     "projectDetails": "የፕሮጀክት ዝርዝር",
+    "openProjectPhotos": "የፕሮጀክት ፎቶዎችን ይመልከቱ",
+    "chooseProject": "ፕሮጀክት ይምረጡ",
     "clientLabel": "ደንበኛ",
     "locationLabel": "ቦታ",
     "areaLabel": "የገጽታ ስፋት",
@@ -306,11 +282,13 @@
     "heightLabel": "የሕንፃ ከፍታ",
     "applicationsLabel": "አጠቃቀሞች",
     "applicationsTitle": "ከሕንፃ ሽፋን ባሻገር።",
-    "applicationsText": "ካታሎጉ የ3D ቅርጾች በመግቢያ በሮች፣ በጣሪያ ውስጣዊ ገጽታና በብረት ሥራ ላይ መተግበራቸውን ያሳያል። የብረትና የምልክት ሰሌዳ ሥራዎችንም ያካትታል።",
+    "applicationsText": "የታጠፉና የተቦረቦሩ የብረት ፓነሎች ከእያንዳንዱ ቦታ መጠን፣ ብርሃንና ገጽታ ጋር እንዲስማሙ ይቀረጻሉ።",
     "applicationNames": [
-      "ልዩ የመግቢያ በሮች",
-      "የጣሪያ ውስጣዊ ገጽታ",
-      "የብረትና የምልክት ሰሌዳ ሥራ"
+      "የሕንፃ ሽፋን",
+      "የውስጥ ጣሪያ",
+      "የፀሐይ መከላከያ",
+      "የውበት ንድፍ",
+      "የመግቢያ ጥላ"
     ],
     "finishPoints": [
       "ተመሳሳይ ገጽታና ብጁ ቀለሞች",
@@ -379,8 +357,8 @@
     "start": "Pirojektii jalqabi",
     "eyebrow": "TDL ENGINEERING PLC · FINFINNEE",
     "title": [
-      "Sirrummaa injinariingii.",
-      "Ibsa arkiteekcharii."
+      "Bifa boruu injinariingiidhaan bocuu",
+      "Yeroo tokkotti fuuldura gamoo tokko"
     ],
     "intro": "The Design Lab gamoowwan daldalaa fi jireenyaatiif fuuldura gamoo 3D ammayyaa dizaayinii godha, hojii injinariingii irratti hojjeta, ni oomisha.",
     "introExtended": "Mul’ata kalaqaa fi sirrummaa injinariingii walitti fiduun gamoowwaniif gad fageenya, boca fi bareedina kennina.",
@@ -440,22 +418,6 @@
     "materials": "EEGUMSA FI XUMURA IRRAA",
     "materialTitle": "Eegumsa fi bareedina\nwalitti fidna.",
     "materialText": "TDL oomisha fuuldura gamoo keessatti dibata paawudarii qulqullina qabu fayyadama. Bifa sirrii fi halluu pirojektiif filatameen mul’ata dizaayinii deeggara; dibatichi daandii dandamannaa daalacha, caccabuu fi sararamuu gargaaru kenna. Kaataaloogiin adeemsa xumuraa solventii irraa bilisa ta’e ibsa.",
-    "process": "ADEEMSA KEENYA",
-    "processTitle": "Moodeela waraqaa irraa gara sibiilaatti.",
-    "steps": [
-      "Gorsa",
-      "Moodeela fi agarsiisa",
-      "Saamuda fi fooyya’iinsa",
-      "Oomishaa fi xumura",
-      "Dhaabbii"
-    ],
-    "stepDesc": [
-      "Waa’ee gamoo, kaayyoo dizaayinii fi fedhii pirojektii mari’anna.",
-      "Boca paaraameetirikii qopheessinee agarsiisa 3D fi viidiyoo ilaalla.",
-      "Moodeelota fi saamudota qabatamaa fayyadamuun dachaafamaa fi bal’ina qoranna.",
-      "Kutaalee mirkanaa’an oomishnee xumura filatame hojiirra oolchina.",
-      "Dizaayinii mirkanaa’e gamoo irratti walitti qabnee dhaabna."
-    ],
     "contact": "WANTA ADDA TA’E WALIIN UUMNA",
     "contactTitle": "Gamoo adda ta’u itti aanu\nwaliin haa ijaarru.",
     "contactText": "Fuuldura hoteelaa, seensa mana jireenyaa yookaan gamoo uummataa guddaa yaaddanii? Waa’ee dizaayinii addaa, oomishaa fi dhaabbii pirojektii keessanii waliin haa mari’annu.",
@@ -471,8 +433,6 @@
     "location": "Finfinnee, Itoophiyaa",
     "footer": "TDL Engineering PLC · The Design Lab",
     "theme": "Halluu jijjiiri",
-    "playBackgroundVideo": "Viidiyoo duubbee taphachiisi",
-    "pauseBackgroundVideo": "Viidiyoo duubbee yeroo muraasaaf dhaabi",
     "language": "Afaan",
     "menu": "Baafata bani",
     "catalogue": "Kaataaloogii dhaabbataa buufadhu",
@@ -480,10 +440,15 @@
     "aboutTitle": "Fuuldura diriiraa caalaa.",
     "aboutText": "Fuuldurri gamoo 3D gad fageenya, boca fi miidhagina gamoo dabala. TDL moodeela ammayyaa fi dizaayinii paaraameetirikii yaalii qabatamaa waliin walitti fiduun gamoowwan daldalaa fi jireenyaatiif haguuggii addaa uuma. Kaataaloogiin haala tokko tokko keessatti maxxansa 3D fayyadamuus ni ibsa.",
     "teamTitle": "Ogummaa injinariingii.",
+    "studioTeamPhoto": "Miseensonni garee paaneelota sibiilaa dachaafaman yeroo sakatta’an",
+    "studioSamplePhoto": "Saamuda paaneelii fuuldura gamoo halluu warqee",
+    "studioFabricationPhoto": "Ogeessi sibiilaa paaneelii fuuldura gamoo yeroo oomishu",
     "teamText": "Gareen keenya muuxannoo hojii sibiilaa fi dhaabbii fuuldura gamoo xiyyeeffannoo bal’inaa waliin walitti fida. Boca waraqaa qorachuu irraa hanga walitti hidhamiinsa sibiilaa iddoo hojii irratti sirreessuutti, ogummaan namaa hojii hunda keessatti hirmaata.",
     "projectsTitle": "Hojii ijaarame. Amala adda ta’e.",
     "projectsText": "Pirojektoota afur kaataaloogii dhaabbata keenyaa keessaa: hojii fuuldura gamoo 3D jalqabaa bara 2024 irraa hanga gamoo uummataa meetira 18 ol dheeratu bara 2026tti.",
     "projectDetails": "Bal’ina pirojektii",
+    "openProjectPhotos": "Suuraalee pirojektii ilaalaa",
+    "chooseProject": "Pirojektii filadhaa",
     "clientLabel": "Maamila",
     "locationLabel": "Iddoo",
     "areaLabel": "Bal’ina fuuldura gamoo",
@@ -491,11 +456,13 @@
     "heightLabel": "Dheerina gamoo",
     "applicationsLabel": "FAAYIDALEE",
     "applicationsTitle": "Haguuggii gamoo caalaa.",
-    "applicationsText": "Kaataaloogiin bocawwan fuuldura gamoo seensa balbalaa, saqafaa fi hojii sibiilaa irratti fayyadamuu agarsiisa. Hojii sibiilaa fi mallattoo daldalaas ni hammata.",
+    "applicationsText": "Paaneelonni sibiilaa dachaafamanii fi uraman guddina, ifaa fi bifa bakka itti dhaabaman waliin akka walsimaniif bocamu.",
     "applicationNames": [
-      "Seensa balbalaa adda ta’e",
-      "Hojii saqafaa",
-      "Hojii sibiilaa fi mallattoo"
+      "Haguuggii gamoo",
+      "Saqafa",
+      "Gaaddisa aduu",
+      "Bareedina",
+      "Gaaddisa seensaa"
     ],
     "finishPoints": [
       "Bifa wal simaa fi halluu filatame",

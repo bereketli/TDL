@@ -1,6 +1,11 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { defaultTheme } from '@/lib/content';
+import '@fontsource-variable/cormorant-garamond';
+import '@fontsource-variable/cormorant-garamond/wght-italic.css';
+import '@fontsource-variable/manrope';
+import '@fontsource-variable/noto-serif-ethiopic';
+import '@fontsource-variable/noto-sans-ethiopic';
 import './globals.css';
 export const metadata: Metadata = {
   title: 'TDL The Design Lab | Façade Design, Engineering & Fabrication',

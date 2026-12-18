@@ -4,7 +4,6 @@
   background: #f2f4f1;
   color: #1f2b24;
   padding: clamp(16px, 4vw, 54px);
-  font-family: DM Sans, Noto Sans Ethiopic, Arial, sans-serif;
 }
 .editor h1 {
   font-size: clamp(32px, 5vw, 52px);

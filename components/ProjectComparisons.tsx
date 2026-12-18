@@ -37,7 +37,7 @@ const photoPairs = [
 }>;
 
 const rotationDelay = 2000;
-const imageSizes = '(max-width: 720px) calc(100vw - 24px), (max-width: 1520px) 95vw, 1440px';
+const imageSizes = '(max-width: 720px) 90vw, (max-width: 1440px) 53vw, 720px';
 
 export function getProjectComparisons(projects: Project[], language: Language) {
   return photoPairs.flatMap(pair => {
@@ -132,8 +132,8 @@ export function ProjectComparisons({ comparisons, copy }: {
   }
 
   return <section className="project-comparisons section-pad" aria-labelledby="comparison-heading">
-    <div className="section-heading reveal">
-      <div><h2 id="comparison-heading">{copy.title}</h2></div>
+    <div className="comparison-intro reveal">
+      <h2 id="comparison-heading">{copy.title}</h2>
       <p id="comparison-instructions">{copy.instructions}</p>
     </div>
     <figure className="comparison-figure reveal"
