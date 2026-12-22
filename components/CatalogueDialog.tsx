@@ -35,12 +35,14 @@ export function CatalogueDialog({ dialogRef, url, t, language }: {
     onClick={event => { if (status !== 'sending' && event.target === event.currentTarget) event.currentTarget.close(); }}>
     <form method="dialog" onSubmit={async event => {
       event.preventDefault();
-      if (!await submit(event.currentTarget)) return;
+      if (status === 'partial') return;
+      const outcome = await submit(event.currentTarget);
+      if (!outcome) return;
       const link = document.createElement('a');
       link.href = url;
       link.download = 'TDL-Catalogue.pdf';
       link.click();
-      dialogRef.current?.close();
+      if (outcome === 'sent') dialogRef.current?.close();
     }}>
       <span className="eyebrow">– {t.catalogue}</span>
       <h2 id="catalogue-title">{text.title}<em>{text.accent}</em>{text.end}</h2>
@@ -53,8 +55,8 @@ export function CatalogueDialog({ dialogRef, url, t, language }: {
         <legend className="eyebrow">{text.role}</legend>
         {text.roles.map((role, index) => <label key={role}><input disabled={status === 'sending'} type="radio" name="role" value={copy.en.roles[index]} required />{role}</label>)}
       </fieldset>
-      <button className="button" type="submit" disabled={status === 'sending'}>{status === 'sending' ? t.sending : text.download}<ArrowRight size={16} /></button>
-      <small role="status">{status === 'error' || status === 'invalid' ? t[status] : t.catalogueNote}</small>
+      <button className="button" type="submit" disabled={status === 'sending' || status === 'partial'}>{status === 'sending' ? t.sending : text.download}<ArrowRight size={16} /></button>
+      <small role="status">{status === 'partial' || status === 'error' || status === 'invalid' ? t[status] : t.catalogueNote}</small>
       <button disabled={status === 'sending'} className="modal-close icon" type="button" aria-label={t.close} onClick={() => dialogRef.current?.close()}><X size={19} /></button>
     </form>
   </dialog>;

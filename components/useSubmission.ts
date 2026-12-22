@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 export function useSubmission(kind: 'catalogue' | 'inquiry') {
-  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'invalid' | 'error'>('idle');
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'partial' | 'invalid' | 'error'>('idle');
   async function submit(form: HTMLFormElement) {
     if (status === 'sending') return false;
     setStatus('sending');
@@ -11,9 +11,11 @@ export function useSubmission(kind: 'catalogue' | 'inquiry') {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), kind }),
       });
-      if (response.ok && (await response.json()).ok) {
-        setStatus('sent');
-        return true;
+      const result = response.ok && await response.json();
+      if (result.ok) {
+        const outcome = result.confirmationSent ? 'sent' : 'partial';
+        setStatus(outcome);
+        return outcome;
       }
       setStatus(response.status === 400 ? 'invalid' : 'error');
     } catch {
