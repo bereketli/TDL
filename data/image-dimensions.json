@@ -31,10 +31,6 @@
     "width": 1700,
     "height": 1133
   },
-  "/images/projects/hillside-detail.webp": {
-    "width": 902,
-    "height": 779
-  },
   "/images/projects/hillside-entrance-evening.webp": {
     "width": 1350,
     "height": 1800
@@ -87,10 +83,6 @@
     "width": 1275,
     "height": 1700
   },
-  "/images/projects/mesob-panel-and-foliage.webp": {
-    "width": 1800,
-    "height": 1800
-  },
   "/images/projects/mesob-panel-finish.webp": {
     "width": 1800,
     "height": 1800
@@ -118,10 +110,6 @@
   "/images/projects/mesob.webp": {
     "width": 750,
     "height": 747
-  },
-  "/images/projects/olkai-detail.webp": {
-    "width": 1003,
-    "height": 751
   },
   "/images/projects/olkai-entrance-after-construction.webp": {
     "width": 960,
@@ -194,5 +182,97 @@
   "/images/studio/coating-restored.webp": {
     "width": 940,
     "height": 1674
+  },
+  "/images/studio/edge-polishing.webp": {
+    "width": 1069,
+    "height": 2200
+  },
+  "/images/studio/panel-forming.webp": {
+    "width": 1069,
+    "height": 2200
+  },
+  "/images/studio/frame-grinding.webp": {
+    "width": 1650,
+    "height": 2200
+  },
+  "/images/studio/laser-cutting.webp": {
+    "width": 1650,
+    "height": 2200
+  },
+  "/images/studio/panel-inspection.webp": {
+    "width": 1650,
+    "height": 2200
+  },
+  "/images/studio/bench-grinding.webp": {
+    "width": 1920,
+    "height": 1444
+  },
+  "/images/brand/tdl-white.png": {
+    "width": 900,
+    "height": 260
+  },
+  "/images/products/panel-3d-01.webp": {
+    "width": 1280,
+    "height": 1280
+  },
+  "/images/products/panel-3d-02.webp": {
+    "width": 1280,
+    "height": 1280
+  },
+  "/images/products/panel-3d-03.webp": {
+    "width": 960,
+    "height": 1280
+  },
+  "/images/products/panel-3d-04.webp": {
+    "width": 960,
+    "height": 1280
+  },
+  "/images/products/kinetic-01.webp": {
+    "width": 1209,
+    "height": 2260
+  },
+  "/images/products/kinetic-02.webp": {
+    "width": 1221,
+    "height": 2244
+  },
+  "/images/products/parametric-01.webp": {
+    "width": 1797,
+    "height": 1797
+  },
+  "/images/products/parametric-02.webp": {
+    "width": 1797,
+    "height": 1797
+  },
+  "/images/products/parametric-03.webp": {
+    "width": 1796,
+    "height": 1797
+  },
+  "/images/products/coin-01.webp": {
+    "width": 1797,
+    "height": 1797
+  },
+  "/images/products/coin-02.webp": {
+    "width": 1797,
+    "height": 1797
+  },
+  "/images/products/coin-03.webp": {
+    "width": 1796,
+    "height": 1797
+  },
+  "/images/products/coin-04.webp": {
+    "width": 1796,
+    "height": 1797
+  },
+  "/images/projects/application-ceiling.webp": {
+    "width": 1800,
+    "height": 2400
+  },
+  "/images/projects/application-canopy.webp": {
+    "width": 1800,
+    "height": 2400
+  },
+  "/images/projects/application-sun-breaker.webp": {
+    "width": 1800,
+    "height": 2400
   }
 }

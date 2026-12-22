@@ -1,8 +1,9 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { defaultTheme, projectImage, projectPhotoSets, type Language, type Theme } from '@/lib/content';
 import { localizedCopy, siteCopy, type PublishedSite } from '@/lib/site-content';
+import { CatalogueDialog } from './CatalogueDialog';
 import { Header } from './Header';
 import { HeroPhotoGrid } from './HeroPhotoGrid';
 import { Media } from './Media';
@@ -20,6 +21,8 @@ export default function Website({ site }: { site: PublishedSite }) {
   const [theme, setTheme] = useState<Theme>(defaultTheme);
   const [preferencesReady, setPreferencesReady] = useState(false);
   const [modal, setModal] = useState<ModalState>(null);
+  const catalogueDialog = useRef<HTMLDialogElement>(null);
+  const openCatalogue = () => catalogueDialog.current?.showModal();
   const t = siteCopy(site, language);
   const { visibility } = site;
   const work = visibility.projects && site.projects.length > 0;
@@ -64,19 +67,23 @@ export default function Website({ site }: { site: PublishedSite }) {
       <div id="home">
         {visibility.homepage && <section className="hero">
           <div className="hero-copy">
-            <HeroPhotoGrid projects={site.projects} />
+            <HeroPhotoGrid />
             <div className="eyebrow">{t.eyebrow}</div>
             <h1><span className="hero-title-line"><span>{t.title[0]}</span></span>{' '}
-              <span className="hero-title-line"><em>{t.title[1]}</em></span></h1>
+            <span className="hero-title-line">
+  <em style={{ fontSize: "1.6em" }}>{t.title[1]}</em>
+</span></h1>
+            <Media className="hero-logo" src="/images/brand/tdl-white.png" alt="TDL The Design Lab Façades" sizes="220px" loading="eager" />
             <div className="intro-row"><div>
-              <p className="lead">{t.intro}<span className="hero-intro-extended">{' '}{t.introExtended}</span></p>
+              {!heroProject && <p className="lead">{t.intro} {t.introExtended}</p>}
               {t.intro2 && <p>{t.intro2}</p>}
               {work && <a className="text-link" href="#work">{t.explore}<ArrowRight size={23} /></a>}
-            </div><span className="hero-side">THE DESIGN LAB<br />FORM / LIGHT / IDENTITY</span></div>
+            </div><span className="hero-side">FORM/LIGHT/SHADE AND SHADOW</span></div>
           </div>
           {heroProject && <div className="hero-image"><Media
             src={heroProject.image === projectImage('fuyat') ? projectImage('fuyat-banner-restored') : heroProject.image}
             alt={localizedCopy(heroProject.text, language).name} sizes="100vw" quality={90} priority />
+            <p className="facade-intro">{t.intro} <em>{t.introExtended}</em></p>
             <span className="image-caption">TDL / 3D FAÇADES</span>
             {work && <a className="scroll-pill" href={`#project-${heroProject.id}`}>{t.scroll}<ArrowRight size={16} /></a>}
           </div>}
@@ -91,7 +98,7 @@ export default function Website({ site }: { site: PublishedSite }) {
         </section></ScrollSection>}
       </div>
       {visibility.company && <ScrollSection id="studio"><Studio t={t} team={visibility.team}
-        teamPhoto={site.teamPhoto} catalogue={site.catalogue} /></ScrollSection>}
+        teamPhoto={site.teamPhoto} onCatalogue={site.catalogue ? openCatalogue : undefined} /></ScrollSection>}
       <ScrollSection id="products"><Products language={language} onOpen={openPhotos} /></ScrollSection>
       {work && <ScrollSection id="work"><Projects t={t} projects={site.projects} language={language}
         onOpenProject={openProject} /></ScrollSection>}
@@ -105,10 +112,11 @@ export default function Website({ site }: { site: PublishedSite }) {
       {visibility.materials && <ScrollSection><Materials t={t} contact={visibility.contact} /></ScrollSection>}
       {visibility.applications && <ScrollSection><Applications t={t} /></ScrollSection>}
       {visibility.contact && <ScrollSection id="contact">
-        <Contact t={t} site={site} onPrepare={text => setModal({ kind: 'inquiry', text })} />
+        <Contact onCatalogue={openCatalogue} t={t} site={site} />
       </ScrollSection>}
     </main>
     <footer className="reveal"><span>TDL / THE DESIGN LAB</span><span>{t.footer}</span><a href="#home">{t.location}<ArrowUpRight size={15} /></a></footer>
+    {site.catalogue && <CatalogueDialog dialogRef={catalogueDialog} url={site.catalogue} language={language} t={t} />}
     <ViewerDialog key={modal?.kind === 'inquiry' ? modal.text : 'image-viewer'} t={t} language={language} modal={modal}
       projects={projectAlbums} onSelectProject={openProject}
       onClose={() => setModal(null)} onNavigate={direction => setModal(current => {

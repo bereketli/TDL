@@ -76,8 +76,13 @@
     "name": "Your name",
     "email": "Email address",
     "message": "Tell us about your project",
-    "send": "Prepare inquiry",
-    "formNote": "This prototype prepares an inquiry you can copy. It does not send a message.",
+    "send": "Send inquiry",
+    "formNote": "We’ll use your email to reply to your inquiry.",
+    "sending": "Sending…",
+    "sent": "Your inquiry has been sent.",
+    "invalid": "Check your details and try again.",
+    "error": "We couldn’t send your request. Please try again shortly.",
+    "catalogueNote": "Your contact details and role will be emailed to The Design Lab.",
     "ready": "Your inquiry is ready",
     "copy": "Copy inquiry",
     "copied": "Copied",
@@ -90,7 +95,7 @@
     "catalogue": "Download company catalogue",
     "aboutLabel": "THE DESIGN LAB / ABOUT US",
     "aboutTitle": "Beyond a flat surface.",
-    "aboutText": "A 3D façade introduces depth, texture and geometry to a building’s exterior. At TDL, advanced modelling and parametric design meet practical experimentation to create customised building skins for commercial and domestic projects. The catalogue also describes 3D printing as a tool used in some cases.",
+    "aboutText": "A 3D façade introduces depth, texture and geometry to a building’s exterior. At TDL, advanced modelling and parametric design meet practical experimentation to create customised building skins for commercial and domestic projects.",
     "teamTitle": "The artistry of engineering.",
     "studioTeamPhoto": "Team members inspecting folded metal façade panels",
     "studioSamplePhoto": "Gold façade panel prototype",
@@ -140,7 +145,7 @@
         "area": "83 m²",
         "year": "2025",
         "image": "olkai",
-        "detailImage": "olkai-detail",
+        "detailImage": "olkai-perforated-corner",
         "title": "A backdrop for a distinctive brand.",
         "text": "A façade that connects coffee culture with three dimensional design. The project translates the client’s vision into a patterned architectural frontage and an expressive setting for the brand.\n\nLook closely and you can see coffee bean shapes cut into the gold panels. The pattern carries around the entrance and the roastery sign, giving the storefront a detail that belongs to the business inside."
       },
@@ -151,7 +156,7 @@
         "area": "90 m²",
         "year": "2026",
         "image": "hillside",
-        "detailImage": "hillside-detail",
+        "detailImage": "hillside-canopy-lighting",
         "title": "A sculptural welcome.",
         "text": "Intricate 3D patterns transform the main residential entrance into a sculptural gateway. The design creates an inviting transition from the city into the homes beyond.\n\nThe pattern wraps from the columns to the underside of the canopy. In daylight you see the depth of the folds. After dark, warm light traces the same geometry and makes the entrance easy to spot from the street."
       },
@@ -168,9 +173,7 @@
         "text": "Delivered in collaboration with Ethio Global Construction, this 238 m² façade forms part of the MESOB Center, which stands 18 metres tall. TDL’s scope covered initial design, precision production and site installation.\n\nWe worked with Ethio Global Construction from design through fabrication and installation. The vertical strips set a rhythm across the building, and the folded metal catches the light differently as you walk past."
       }
     ],
-    "designTools": "Revit / Dynamo / Rhinoceros",
     "socialHandle": "@TDL_THEDESIGNLAB_FACADES",
-    "toolsLabel": "Computational design tools featured in our catalogue",
     "fabrication": "Fabrication"
   },
   "am": {
@@ -250,8 +253,13 @@
     "name": "ስምዎ",
     "email": "የኢሜይል አድራሻ",
     "message": "ስለ ፕሮጀክትዎ ይንገሩን",
-    "send": "ጥያቄ ያዘጋጁ",
-    "formNote": "ይህ ማሳያ ለመቅዳት የሚችሉትን ጥያቄ ያዘጋጃል። መልዕክት አይልክም።",
+    "send": "ጥያቄ ይላኩ",
+    "formNote": "ለጥያቄዎ በኢሜይል እንመልሳለን።",
+    "sending": "በመላክ ላይ…",
+    "sent": "ጥያቄዎ ተልኳል።",
+    "invalid": "መረጃዎን ያረጋግጡና እንደገና ይሞክሩ።",
+    "error": "ጥያቄዎን መላክ አልቻልንም። እባክዎ ቆይተው ይሞክሩ።",
+    "catalogueNote": "የመገናኛ መረጃዎና ሙያዎ ለThe Design Lab በኢሜይል ይላካሉ።",
     "ready": "ጥያቄዎ ዝግጁ ነው",
     "copy": "ጥያቄውን ይቅዱ",
     "copied": "ተቀድቷል",
@@ -264,7 +272,7 @@
     "catalogue": "የድርጅቱን ካታሎግ ያውርዱ",
     "aboutLabel": "ስለ ዘ ዲዛይን ላብ",
     "aboutTitle": "ከጠፍጣፋ ገጽታ ባሻገር።",
-    "aboutText": "የ3D ገጽታ ለሕንፃ ውጫዊ አካል ጥልቀትና ቅርጽ ይጨምራል። ቲዲኤል ዘመናዊ ሞዴሊንግንና ፓራሜትሪክ ንድፍን ከተግባራዊ ሙከራ ጋር በማዋሃድ ለንግድና ለመኖሪያ ሕንፃዎች ብጁ ሽፋኖችን ይፈጥራል። ካታሎጉ በአንዳንድ ሁኔታዎች 3D ህትመትም እንደሚጠቀም ይጠቅሳል።",
+    "aboutText": "የ3D ገጽታ ለሕንፃ ውጫዊ አካል ጥልቀትና ቅርጽ ይጨምራል። ቲዲኤል ዘመናዊ ሞዴሊንግንና ፓራሜትሪክ ንድፍን ከተግባራዊ ሙከራ ጋር በማዋሃድ ለንግድና ለመኖሪያ ሕንፃዎች ብጁ ሽፋኖችን ይፈጥራል።",
     "teamTitle": "የምህንድስና ጥበብ።",
     "studioTeamPhoto": "የቡድን አባላት የታጠፉ የብረት ፓነሎችን ሲመረምሩ",
     "studioSamplePhoto": "ወርቃማ የሕንፃ ገጽታ ፓነል ናሙና",
@@ -314,7 +322,7 @@
         "area": "83 m²",
         "year": "2025",
         "image": "olkai",
-        "detailImage": "olkai-detail",
+        "detailImage": "olkai-perforated-corner",
         "title": "ለብራንድ ልዩ መድረክ።",
         "text": "የቡና ባህልን ከሦስት አቅጣጫዊ ንድፍ ጋር የሚያገናኝ ገጽታ። የደንበኛውን ራዕይ ወደ ቅርጽ ያለው የሕንፃ ፊትና የብራንድ መገለጫ ይቀይራል።\n\nየወርቃማዎቹን ፓነሎች በቅርብ ሲመለከቱ የቡና ፍሬ ቅርጽ ያላቸውን ቀዳዳዎች ያያሉ። ንድፉ በመግቢያውና በቡና ጥብስ ቤቱ ምልክት ዙሪያ በመቀጠል ለሕንፃው ፊት የራሱን ገጽታ ይሰጠዋል።"
       },
@@ -325,7 +333,7 @@
         "area": "90 m²",
         "year": "2026",
         "image": "hillside",
-        "detailImage": "hillside-detail",
+        "detailImage": "hillside-canopy-lighting",
         "title": "ልዩ አቀባበል።",
         "text": "ዝርዝር 3D ቅርጾች ዋናውን የመኖሪያ መግቢያ ወደ ልዩ በር ይቀይራሉ። ከከተማው ወደ መኖሪያ ቤቶች የሚደረገውን ሽግግር ማራኪ ያደርጋሉ።\n\nንድፉ ከአምዶቹ ተነስቶ እስከ መግቢያ ጣሪያው ሥር ይዘልቃል። በቀን የታጠፉት ፓነሎች ጥልቀት ይታያል። ማታ ደግሞ ሞቅ ያለ ብርሃን ቅርጾቹን በማጉላት መግቢያውን ከመንገድ ለማየት ቀላል ያደርገዋል።"
       },
@@ -342,9 +350,7 @@
         "text": "ከኢትዮ ግሎባል ኮንስትራክሽን ጋር በመተባበር የተሠራው 238 ካሬ ሜትር የሕንፃ ገጽታ የ18 ሜትር ከፍታ ያለው የመሶብ ማዕከል አካል ነው። የቲዲኤል ሥራ ከመጀመሪያ ንድፍ እስከ ማምረትና ተከላ ድረስ ነበር።\n\nከንድፍ ጀምሮ እስከ ምርትና ገጠማ ድረስ ከኢትዮ ግሎባል ኮንስትራክሽን ጋር ሠርተናል። ቀጥ ብለው የተደረደሩት ፓነሎች ለሕንፃው ወጥ ንድፍ ይሰጣሉ። በእግር ሲያልፉ የታጠፈው ብረት ብርሃኑን በተለያየ መልኩ ያንጸባርቃል።"
       }
     ],
-    "designTools": "Revit / Dynamo / Rhinoceros",
     "socialHandle": "@TDL_THEDESIGNLAB_FACADES",
-    "toolsLabel": "በካታሎጋችን የተጠቀሱ የኮምፒውተር ንድፍ መሣሪያዎች",
     "fabrication": "የማምረት ሂደት"
   },
   "om": {
@@ -424,8 +430,13 @@
     "name": "Maqaa keessan",
     "email": "Teessoo imeelii",
     "message": "Waa’ee pirojektii keessanii nuuf ibsaa",
-    "send": "Gaaffii qopheessi",
-    "formNote": "Agarsiisni kun gaaffii garagalchuu dandeessan qopheessa. Ergaa hin ergu.",
+    "send": "Gaaffii ergi",
+    "formNote": "Gaaffii keessaniif imeeliidhaan deebii kennina.",
+    "sending": "Ergamaa jira…",
+    "sent": "Gaaffiin keessan ergameera.",
+    "invalid": "Odeeffannoo keessan mirkaneessaa irra deebi’aa yaalaa.",
+    "error": "Gaaffii keessan erguu hin dandeenye. Maaloo yeroo muraasa booda yaalaa.",
+    "catalogueNote": "Odeeffannoon quunnamtii fi gaheen keessan imeeliidhaan gara The Design Lab ergamu.",
     "ready": "Gaaffiin keessan qophaa’eera",
     "copy": "Gaaffii garagalchi",
     "copied": "Garagalchame",
@@ -438,7 +449,7 @@
     "catalogue": "Kaataaloogii dhaabbataa buufadhu",
     "aboutLabel": "WAA’EE THE DESIGN LAB",
     "aboutTitle": "Fuuldura diriiraa caalaa.",
-    "aboutText": "Fuuldurri gamoo 3D gad fageenya, boca fi miidhagina gamoo dabala. TDL moodeela ammayyaa fi dizaayinii paaraameetirikii yaalii qabatamaa waliin walitti fiduun gamoowwan daldalaa fi jireenyaatiif haguuggii addaa uuma. Kaataaloogiin haala tokko tokko keessatti maxxansa 3D fayyadamuus ni ibsa.",
+    "aboutText": "Fuuldurri gamoo 3D gad fageenya, boca fi miidhagina gamoo dabala. TDL moodeela ammayyaa fi dizaayinii paaraameetirikii yaalii qabatamaa waliin walitti fiduun gamoowwan daldalaa fi jireenyaatiif haguuggii addaa uuma.",
     "teamTitle": "Ogummaa injinariingii.",
     "studioTeamPhoto": "Miseensonni garee paaneelota sibiilaa dachaafaman yeroo sakatta’an",
     "studioSamplePhoto": "Saamuda paaneelii fuuldura gamoo halluu warqee",
@@ -488,7 +499,7 @@
         "area": "83 m²",
         "year": "2025",
         "image": "olkai",
-        "detailImage": "olkai-detail",
+        "detailImage": "olkai-perforated-corner",
         "title": "Bakka eenyummaa daldalaa ibsu.",
         "text": "Fuuldura gamoo aadaa bunaa fi dizaayinii 3D walitti fidu. Mul’ata maamilaa gara fuuldura gamoo boca qabu fi eenyummaa daldalaa ibsutti jijjiira.\n\nDhiyeenyaan yoo ilaaltan, paanaaliiwwan halluu warqee qaban irratti boca firii bunaa ni argitu. Bocni kun naannoo balbala seensaafi mallattoo mana buna waaduu irratti itti fufa."
       },
@@ -499,7 +510,7 @@
         "area": "90 m²",
         "year": "2026",
         "image": "hillside",
-        "detailImage": "hillside-detail",
+        "detailImage": "hillside-canopy-lighting",
         "title": "Seensa simannaa adda ta’e.",
         "text": "Bocawwan 3D bal’inaan hojjetaman seensa mana jireenyaa gara balbala adda ta’etti jijjiiru. Ce’umsa magaalaa irraa gara manaatti taasifamu hawwataa godha.\n\nBocni kun utubaawwan irraa ka’ee hanga jala golgaa balbala seensaatti itti fufa. Guyyaa gad fageenyi paanaaliiwwan dachaafamanii ni mul’ata. Halkan immoo ifni ho’aan boca sana mul’isee balbala seensaa karaa irraa adda baasuuf gargaara."
       },
@@ -516,9 +527,7 @@
         "text": "Ethio Global Construction waliin hojjetame. Fuuldurri gamoo 238 m² kun qaama MESOB Center meetira 18 ol dheeratuuti. Hojiin TDL dizaayinii jalqabaa, oomishaa fi dhaabbii iddoo hojii hammate.\n\nDizaayinii irraa kaasee hanga oomishaafi dhaabbii paanaaliiwwaniitti Ethio Global Construction waliin hojjenne. Tarreewwan dhaabbataa fuula gamoo irratti irra deddeebi’u. Yeroo cinaa darbitan sibiilli dachaafame ifa bifa adda addaatiin calaqqisiisa."
       }
     ],
-    "designTools": "Revit / Dynamo / Rhinoceros",
     "socialHandle": "@TDL_THEDESIGNLAB_FACADES",
-    "toolsLabel": "Meeshaalee dizaayinii kompiitaraa kaataaloogii keenya keessatti ibsaman",
     "fabrication": "Oomisha"
   }
 }

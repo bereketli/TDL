@@ -14,7 +14,7 @@ export const projectPhotoSets: Readonly<Partial<Record<string, readonly string[]
   olkai: ['olkai-panel-installation', 'olkai-panel-alignment'],
   mesob: [
     'mesob-front-elevation', 'mesob-screen-from-below', 'mesob-screen-oblique',
-    'mesob-panel-and-foliage', 'mesob-folded-panels', 'mesob-panel-finish',
+    'mesob-screen-and-sky', 'mesob-folded-panels', 'mesob-panel-finish',
   ],
 };
 export const projectPhotoLabels = {

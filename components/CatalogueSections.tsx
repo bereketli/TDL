@@ -3,17 +3,17 @@ import { projectImage, studioImage, type Copy, type Language } from '@/lib/conte
 import { localizedCopy, type Project, type Service } from '@/lib/site-content';
 import { Media } from './Media';
 
-export function Studio({ t, team, teamPhoto, catalogue }: { t: Copy; team: boolean; teamPhoto: string; catalogue: string }) {
+export function Studio({ t, team, teamPhoto, onCatalogue }: { t: Copy; team: boolean; teamPhoto: string; onCatalogue?: () => void }) {
   return <section className="catalogue-studio section-pad">
     <div className="section-heading reveal"><div><span className="eyebrow">{t.aboutLabel}</span><h2>{t.aboutTitle}</h2></div>
-      <div><p>{t.aboutText}</p><span className="micro">{t.toolsLabel}</span><p className="design-tools">{t.designTools}</p></div>
+      <div><p>{t.aboutText}</p></div>
     </div>
     {team && <div className="craft-photos reveal">
       {teamPhoto && <Media src={teamPhoto} className="reveal-frame" alt={t.studioTeamPhoto} loading="lazy" sizes="(max-width: 720px) 90vw, 31vw" />}
       <Media src={studioImage('sample')} className="reveal-frame" alt={t.studioSamplePhoto} loading="lazy" sizes="(max-width: 720px) 90vw, 31vw" />
       <Media src={studioImage('metalwork-clean')} className="reveal-frame" alt={t.studioFabricationPhoto} loading="lazy" sizes="(max-width: 720px) 90vw, 31vw" />
     </div>}
-    {catalogue && <a className="text-link studio-catalogue" href={catalogue} download>{t.catalogue}<ArrowUpRight size={19} /></a>}
+    {onCatalogue && <button type="button" className="text-link studio-catalogue" onClick={onCatalogue} aria-haspopup="dialog">{t.catalogue}<ArrowUpRight size={19} /></button>}
   </section>;
 }
 
@@ -70,8 +70,8 @@ export function Materials({ t, contact }: { t: Copy; contact: boolean }) {
 }
 
 export function Applications({ t }: { t: Copy }) {
-  const photos = ['mesob-cladding-elevation', 'olkai-detail', 'mesob-screen-oblique',
-    'olkai-gold-frontage', 'hillside-canopy-lighting'];
+  const photos = ['mesob-cladding-elevation', 'application-ceiling', 'application-sun-breaker',
+    'olkai-gold-frontage', 'application-canopy'];
 
   return <section className="catalogue-applications section-pad"><div className="section-heading reveal"><div><span className="eyebrow">{t.applicationsLabel}</span><h2>{t.applicationsTitle}</h2></div></div>
     <div className="application-grid">{photos.map((image, index) => <article className="reveal" key={image}>

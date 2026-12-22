@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
-import { projectImage, projectPhotoSets } from '@/lib/content';
-import type { Project } from '@/lib/site-content';
+import { projectImage } from '@/lib/content';
 import { Media } from './Media';
 
 const desktopHeights = [[58, 42], [39, 61], [65, 35]];
@@ -98,7 +97,7 @@ function HeroPhotoTracks({ photos, phone = false }: { photos: string[]; phone?: 
           ...column, tiles: column.tiles.map(tile => tile === target ? { ...tile, next } : tile),
         }));
       });
-    }, 1900);
+    }, 1300);
     return () => window.clearInterval(timer);
   }, [allowMotion, inView, photos]);
 
@@ -127,12 +126,12 @@ function HeroPhotoTracks({ photos, phone = false }: { photos: string[]; phone?: 
         }}>
         {[...tiles, ...(incoming ? [incoming] : [])].map(tile => <div className="hero-photo-tile"
           key={tile.id} style={{ height: `${tile.height}%` }}>
-          <Media key={tile.src} src={tile.src} alt="" sizes={tileImageSizes} loading={tile === incoming ? 'eager' : 'lazy'}
+          <Media key={tile.src} src={tile.src} alt="" sizes={tileImageSizes} quality={90} loading={tile === incoming ? 'eager' : 'lazy'}
             onLoad={tile === incoming ? () => updateColumn(index, incoming, column => ({
               tiles: column.tiles, incoming: { ...incoming, ready: true },
             })) : undefined}
             onError={tile === incoming ? () => updateColumn(index, incoming, column => ({ tiles: column.tiles })) : undefined} />
-          {tile.next && <Media key={tile.next} src={tile.next} alt="" sizes={tileImageSizes} loading="eager"
+          {tile.next && <Media key={tile.next} src={tile.next} alt="" sizes={tileImageSizes} quality={90} loading="eager"
             data-replacement={tile.loaded ? 'ready' : 'loading'}
             onLoad={() => updateTile(tile, { ...tile, loaded: true })}
             onError={() => updateTile(tile, { id: tile.id, src: tile.src, height: tile.height })}
@@ -143,15 +142,17 @@ function HeroPhotoTracks({ photos, phone = false }: { photos: string[]; phone?: 
   </div>;
 }
 
-export function HeroPhotoGrid({ projects }: { projects: Project[] }) {
-  const [photos] = useState(() => [...new Set([
-    ...projects.map(project => project.image),
-    ...projects.map(project => project.detailImage),
-    ...projects.flatMap(project => (projectPhotoSets[project.id] ?? []).map(projectImage)),
-  ].filter(Boolean))]);
+// Keep installation and workshop shots in their own galleries.
+const finishedPhotos = [
+  'fuyat-banner-restored', 'mesob-courtyard-flags', 'hillside-canopy-lighting',
+  'mesob-folded-panels', 'olkai-gold-frontage', 'mesob-screen-from-below',
+  'hillside-entrance-evening', 'mesob-cladding-elevation', 'olkai-perforated-corner',
+  'mesob-screen-and-sky', 'mesob-entrance-flags', 'mesob-screen-oblique',
+].map(projectImage);
 
-  return photos.length ? <>
-    <HeroPhotoTracks photos={photos} />
-    <HeroPhotoTracks photos={photos} phone />
-  </> : null;
+export function HeroPhotoGrid() {
+  return <>
+    <HeroPhotoTracks photos={finishedPhotos} />
+    <HeroPhotoTracks photos={finishedPhotos} phone />
+  </>;
 }

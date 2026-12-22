@@ -9,15 +9,21 @@ const categories = ['all', 'buildings', 'details', 'fabrication'] as const;
 type Category = (typeof categories)[number];
 const photos: { src: string; project?: 'mesob' | 'olkai'; category: Exclude<Category, 'all'> }[] = [
   { src: projectImage('mesob-cladding-elevation'), project: 'mesob', category: 'buildings' },
+  { src: studioImage('bench-grinding'), category: 'fabrication' },
   { src: studioImage('metalwork-in-progress'), category: 'fabrication' },
   { src: projectImage('olkai-signed-frontage'), project: 'olkai', category: 'buildings' },
   { src: projectImage('mesob-screen-and-sky'), project: 'mesob', category: 'details' },
+  { src: studioImage('laser-cutting'), category: 'fabrication' },
   { src: projectImage('olkai-perforated-corner'), project: 'olkai', category: 'details' },
+  { src: studioImage('panel-inspection'), category: 'fabrication' },
   { src: projectImage('mesob-courtyard-flags'), project: 'mesob', category: 'buildings' },
   { src: projectImage('mesob-screen-joints'), project: 'mesob', category: 'details' },
+  { src: studioImage('panel-forming'), category: 'fabrication' },
   { src: projectImage('olkai-gold-frontage'), project: 'olkai', category: 'buildings' },
+  { src: studioImage('frame-grinding'), category: 'fabrication' },
   { src: projectImage('mesob-screen-shade'), project: 'mesob', category: 'details' },
   { src: projectImage('olkai-walkway'), project: 'olkai', category: 'buildings' },
+  { src: studioImage('edge-polishing'), category: 'fabrication' },
   { src: projectImage('mesob-entrance-flags'), project: 'mesob', category: 'buildings' },
 ];
 
@@ -44,7 +50,7 @@ export function Gallery({ t, language, onOpen }: {
       {shown.map((item, index) => {
         const title = t.projectData.find(project => project.image === item.project)?.name ?? t.fabrication;
         const album = shown.filter(entry => entry.project === item.project).map(entry => entry.src);
-        const wide = filter === 'all' && index === 0;
+        const wide = (filter === 'all' || filter === 'fabrication') && index === 0;
         return <button key={item.src} type="button" className={`study reveal${wide ? ' wide' : ''}`}
           aria-label={`${title}: ${photo} ${album.indexOf(item.src) + 1}`}
           onClick={() => onOpen(title, album, album.indexOf(item.src))}>
